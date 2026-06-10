@@ -46,5 +46,5 @@ UI 조작을 통한 OTT 트레일러 알리미 어플리케이션
 * **Controller / View (`TrailerViewController.swift`)**
   * 하단 탭 바 전환 시 호출되는 예고편 재생 화면. WebKit 프레임워크의 `WKWebView`를 활용하여, 이전 화면에서 선택된 영화의 타이틀 기반 유튜브 트레일러 영상을 인앱(In-App) 환경에서 실시간 렌더링함.
 
-### 2.3 발표 영상
+### 2.4 발표 영상
 * **Youtube 동영상:** (https://www.youtube.com/watch?v=VvtP7vzqBKw)
