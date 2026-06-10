@@ -13,6 +13,9 @@
 		921A33142FD76B1D005EFA6C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 921A33122FD76B1D005EFA6C /* Main.storyboard */; };
 		921A33162FD76B21005EFA6C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 921A33152FD76B21005EFA6C /* Assets.xcassets */; };
 		921A33192FD76B21005EFA6C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 921A33172FD76B21005EFA6C /* LaunchScreen.storyboard */; };
+		921A33212FD76E03005EFA6C /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 921A33202FD76E03005EFA6C /* Movie.swift */; };
+		921A33232FD76E1D005EFA6C /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 921A33222FD76E1D005EFA6C /* NetworkManager.swift */; };
+		921A33252FDA00F3005EFA6C /* TrailerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 921A33242FDA00F3005EFA6C /* TrailerViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +27,9 @@
 		921A33152FD76B21005EFA6C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		921A33182FD76B21005EFA6C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		921A331A2FD76B21005EFA6C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		921A33202FD76E03005EFA6C /* Movie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
+		921A33222FD76E1D005EFA6C /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		921A33242FDA00F3005EFA6C /* TrailerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailerViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -60,7 +66,10 @@
 				921A330E2FD76B1D005EFA6C /* SceneDelegate.swift */,
 				921A33102FD76B1D005EFA6C /* ViewController.swift */,
 				921A33122FD76B1D005EFA6C /* Main.storyboard */,
+				921A33202FD76E03005EFA6C /* Movie.swift */,
+				921A33242FDA00F3005EFA6C /* TrailerViewController.swift */,
 				921A33152FD76B21005EFA6C /* Assets.xcassets */,
+				921A33222FD76E1D005EFA6C /* NetworkManager.swift */,
 				921A33172FD76B21005EFA6C /* LaunchScreen.storyboard */,
 				921A331A2FD76B21005EFA6C /* Info.plist */,
 			);
@@ -139,6 +148,9 @@
 			files = (
 				921A33112FD76B1D005EFA6C /* ViewController.swift in Sources */,
 				921A330D2FD76B1D005EFA6C /* AppDelegate.swift in Sources */,
+				921A33252FDA00F3005EFA6C /* TrailerViewController.swift in Sources */,
+				921A33232FD76E1D005EFA6C /* NetworkManager.swift in Sources */,
+				921A33212FD76E03005EFA6C /* Movie.swift in Sources */,
 				921A330F2FD76B1D005EFA6C /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -287,12 +299,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = A2AL4KRM34;
 				INFOPLIST_FILE = OttTrailerApp/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = kimsunwoo.OttTrailerApp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hansung.OttTrailerApp2171349;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -305,12 +318,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = A2AL4KRM34;
 				INFOPLIST_FILE = OttTrailerApp/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = kimsunwoo.OttTrailerApp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hansung.OttTrailerApp2171349;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
